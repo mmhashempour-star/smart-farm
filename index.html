@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251d"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>SMART FARM</title>
+</head>
+<body>
+<header><div class="brand">🌱 SMART FARM</div><div id="connection" class="pill">قطع از ESP32</div></header>
+<main>
+<section class="panel">
+<h2>وضعیت محیط</h2>
+<div class="metrics">
+<div><small>دمای محیط</small><strong id="temp">-- °C</strong></div>
+<div><small>رطوبت هوا</small><strong id="air">-- %</strong></div>
+<div><small>رطوبت خاک</small><strong id="soil">-- %</strong></div>
+<div><small>نور رشد</small><strong id="lightLevel">--</strong></div>
+</div>
+<div class="connect"><label>آدرس ESP32</label><input id="host" value="http://192.168.4.1" inputmode="url"><button id="connectBtn">اتصال</button></div>
+<p class="hint">گوشی و ESP32 باید روی یک شبکه Wi‑Fi باشند؛ یا به نقطه دسترسی ESP32 وصل شوید.</p>
+</section>
+<section class="panel">
+<h2>تنظیمات کشت</h2>
+<label>انتخاب گیاه</label><select id="plant"><option>بلوبری</option><option>دراگون‌فروت</option></select>
+<label>حالت کنترل</label><div class="switches"><button class="active" data-mode="auto">خودکار</button><button data-mode="manual">دستی</button></div>
+</section>
+<section class="panel">
+<h2>کنترل تجهیزات</h2><div class="devices" id="devices"></div>
+</section>
+<section class="panel">
+<h2>اجرای عملیات</h2><div class="actions"><button id="start">شروع</button><button id="pause">توقف موقت</button><button id="cancel">لغو</button></div>
+<p id="status">آماده به کار</p>
+</section>
+</main>
+<footer>SMART FARM · کنترل محلی Wi‑Fi</footer>
+<script src="app.js"></script>
+</body></html>
